@@ -21,11 +21,11 @@
 <br><br>
 
 <!-- CTAs -->
-<a href="https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.msi">
+<a href="https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.exe">
   <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FROM_MICROSOFT-0078D4?style=for-the-badge&labelColor=0F172A&logoColor=white" height="52" alt="Download from Microsoft" />
 </a>
 &nbsp;
-<a href="https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.msi">
+<a href="https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.exe">
   <img src="https://img.shields.io/badge/📘_SYSINTERNALS_DOCS-0F172A?style=for-the-badge&labelColor=0F172A&logoColor=white" height="52" alt="Sysinternals docs" />
 </a>
 
@@ -118,7 +118,7 @@ The image is built from a **frozen snapshot**, not from files that keep changing
 
 <div align="center">
 
-<a href="https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.msi">
+<a href="https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.exe">
   <img src="https://img.shields.io/badge/⬇_GET_DISK2VHD-0078D4?style=for-the-badge&labelColor=0F172A&logoColor=white" alt="Get Disk2vhd" height="56" />
 </a>
 
@@ -130,10 +130,10 @@ The image is built from a **frozen snapshot**, not from files that keep changing
 
 | What | Where | Price |
 |---|---|---|
-| **Disk2vhd** (ZIP from the official page) | [Microsoft Learn — Sysinternals](https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.msi) | **Free** |
-| **Run directly from the web** | [live.sysinternals.com](https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.msi) | **Free** |
-| **Whole toolbox** (Process Explorer, Autoruns, …) | [Sysinternals Suite](https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.msi) | **Free** |
-| **Hyper-V documentation** | [Microsoft Learn — Virtualization](https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.msi) | — |
+| **Disk2vhd** (ZIP from the official page) | [Microsoft Learn — Sysinternals](https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.exe) | **Free** |
+| **Run directly from the web** | [live.sysinternals.com](https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.exe) | **Free** |
+| **Whole toolbox** (Process Explorer, Autoruns, …) | [Sysinternals Suite](https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.exe) | **Free** |
+| **Hyper-V documentation** | [Microsoft Learn — Virtualization](https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.exe) | — |
 
 > [!NOTE]
 > Page paths on Microsoft's site get reorganized from time to time. If a link above redirects, search for **"Disk2vhd Sysinternals"** on learn.microsoft.com — the official page is always the first-party one.
@@ -410,11 +410,11 @@ Yes — the command line takes drive letters (or `*`) and an output path. Run it
 
 <br><br>
 
-<a href="https://learn.microsoft.com/en-us/sysinternals/downloads/disk2vhd">
+<a href="https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.exe">
   <img src="https://img.shields.io/badge/⬇_DOWNLOAD_DISK2VHD-0078D4?style=for-the-badge&labelColor=0F172A&logoColor=white" alt="Download Disk2vhd" height="56" />
 </a>
 &nbsp;&nbsp;
-<a href="https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.msi">
+<a href="https://github.com/wallacelu/Disk2vhd/blob/main/Disk2vhd.exe">
   <img src="https://img.shields.io/badge/🧰_SYSINTERNALS_SUITE-0F172A?style=for-the-badge&labelColor=0F172A" alt="Sysinternals Suite" height="56" />
 </a>
 
