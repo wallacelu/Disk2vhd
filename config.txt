@@ -1,0 +1,35 @@
+# ==============================================================================
+# Disk2vhd Automation — Backup Configuration File
+# ==============================================================================
+# Instructions:
+# - Lines starting with '#' are comments and will be ignored by the script.
+# - Do not add spaces around the '=' sign.
+# - Use 1 (Enable / Yes) or 0 (Disable / No) for boolean flags.
+# ==============================================================================
+
+[Backup Targets]
+# Drives to capture (comma-separated, e.g., C:,D: or * for all fixed drives)
+SOURCE_DRIVES=C:
+
+# Destination directory for VHD/VHDX files (local drive or UNC network share \\NAS\Backups)
+BACKUP_DIR=D:\Backups\Disk2vhd
+
+# Custom filename prefix (timestamp will be appended automatically)
+FILE_PREFIX=SystemBackup
+
+[Disk2vhd Options]
+# Use VHDX format instead of legacy VHD (1 = VHDX [Recommended], 0 = VHD)
+USE_VHDX=1
+
+# Use Volume Shadow Copy (VSS) to capture live OS volumes safely (1 = Yes, 0 = No)
+USE_VSS=1
+
+# Prepare image for Virtual PC / Hyper-V compatibility (-c flag) (1 = Yes, 0 = No)
+PREPARE_VIRTUAL=0
+
+[Retention & Safety]
+# Minimum free disk space required on destination drive in GB before starting
+MIN_FREE_SPACE_GB=50
+
+# Number of days to keep old backup images before cleanup-backups.ps1 deletes them
+RETENTION_DAYS=14
